@@ -6513,4 +6513,13 @@
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
   }
+,
+  {
+    "name": "Aussie Pay Calculator",
+    "url": "https://aussiepaycalculator.com/",
+    "category": "Finance & Calculators",
+    "pricing": "Free",
+    "description": "Free Australian calculators estimating take-home pay after income tax and Medicare levy, plus superannuation, HECS-HELP, salary packaging and tax tables.",
+    "featured": false
+  }
 ]
